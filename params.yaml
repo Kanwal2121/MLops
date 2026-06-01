@@ -1,0 +1,9 @@
+data:
+   train_size: 0.70
+   random_state: 42
+
+model:
+  n_estimators: 100
+  max_depth: 6
+   
+   
